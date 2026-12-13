@@ -10,7 +10,7 @@
     "pack": "noyau-plugin pack"
   },
   "devDependencies": {
-    "@noyau/plugin-sdk": "github:getnoyau/noyau-plugin-sdk#v0.1.0"
+    "@getnoyau/plugin-sdk": "^0.4.0"
   },
   "engines": { "node": ">=20" }
 }

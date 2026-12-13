@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { testPlugin } from "@noyau/plugin-sdk";
+import { testPlugin } from "@getnoyau/plugin-sdk";
 import plugin from "../server.js";
 
 test("greet counts per account and uses the greeting setting", async () => {

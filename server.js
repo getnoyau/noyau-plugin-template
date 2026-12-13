@@ -1,5 +1,5 @@
 // Server side of the plugin. ctx.storage is private to this plugin and to the signed-in account.
-import { blocks, definePlugin, storedCollection } from "@noyau/plugin-sdk";
+import { blocks, definePlugin, storedCollection } from "@getnoyau/plugin-sdk";
 
 const count = async (ctx) => (await ctx.storage.get("count")) || 0;
 
